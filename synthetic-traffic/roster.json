@@ -1,6 +1,6 @@
 {
-  "lastRunDate": "2026-12-18",
-  "nextId": 295,
+  "lastRunDate": "2026-12-19",
+  "nextId": 299,
   "users": [
     {
       "userId": "synth-0001",
@@ -566,8 +566,8 @@
       "userId": "synth-0081",
       "deviceId": "9873cf93-f0ba-455f-b4fd-8ab021ccb02b",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-11",
-      "sessions": 3
+      "lastSeen": "2026-12-19",
+      "sessions": 5
     },
     {
       "userId": "synth-0082",
@@ -629,8 +629,8 @@
       "userId": "synth-0090",
       "deviceId": "62220487-4786-46f0-8401-5982a43674bc",
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-11",
-      "sessions": 7
+      "lastSeen": "2026-12-19",
+      "sessions": 8
     },
     {
       "userId": "synth-0091",
@@ -769,8 +769,8 @@
       "userId": "synth-0110",
       "deviceId": "e8030e10-6d0d-4c54-b637-d9dc25aa0e2e",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
-      "sessions": 1
+      "lastSeen": "2026-12-19",
+      "sessions": 2
     },
     {
       "userId": "synth-0111",
@@ -951,8 +951,8 @@
       "userId": "synth-0136",
       "deviceId": "47372ff8-eeb3-4ffd-ad9b-cb24ab32e9c3",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-16",
-      "sessions": 6
+      "lastSeen": "2026-12-19",
+      "sessions": 7
     },
     {
       "userId": "synth-0137",
@@ -1553,8 +1553,8 @@
       "userId": "synth-0222",
       "deviceId": "50544381-6c88-4f77-a2bd-62913e55f880",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
-      "sessions": 3
+      "lastSeen": "2026-12-19",
+      "sessions": 4
     },
     {
       "userId": "synth-0223",
@@ -2059,102 +2059,130 @@
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "sessions": 2
+    },
+    {
+      "userId": "synth-0295",
+      "deviceId": "e903f1f2-dda3-47bd-8870-0dfc30dc769f",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "sessions": 2
+    },
+    {
+      "userId": "synth-0296",
+      "deviceId": "8b06471f-24d4-4439-9b58-cf97b94d1730",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "sessions": 1
+    },
+    {
+      "userId": "synth-0297",
+      "deviceId": "0a44e93e-4338-450f-b886-ee2ae4cb7642",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "sessions": 1
+    },
+    {
+      "userId": "synth-0298",
+      "deviceId": "f7162902-e2a0-4336-8d3a-428318a121b5",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "sessions": 1
     }
   ],
   "plan": [
     {
-      "userId": "synth-0069",
-      "returning": true,
-      "sessionsPlanned": 1,
-      "sessionsDone": 1,
-      "personas": [
-        "abandon"
-      ]
-    },
-    {
-      "userId": "synth-0247",
+      "userId": "synth-0222",
       "returning": true,
       "sessionsPlanned": 2,
-      "sessionsDone": 2,
+      "sessionsDone": 1,
       "personas": [
-        "quick",
+        "abandon",
         "quick"
       ]
     },
     {
-      "userId": "synth-0186",
-      "returning": true,
-      "sessionsPlanned": 1,
-      "sessionsDone": 1,
-      "personas": [
-        "abandon"
-      ]
-    },
-    {
-      "userId": "synth-0122",
-      "returning": true,
-      "sessionsPlanned": 1,
-      "sessionsDone": 1,
-      "personas": [
-        "bounce"
-      ]
-    },
-    {
-      "userId": "synth-0221",
-      "returning": true,
-      "sessionsPlanned": 1,
-      "sessionsDone": 1,
-      "personas": [
-        "abandon"
-      ]
-    },
-    {
-      "userId": "synth-0015",
+      "userId": "synth-0136",
       "returning": true,
       "sessionsPlanned": 2,
-      "sessionsDone": 2,
-      "personas": [
-        "bounce",
-        "quick"
-      ]
-    },
-    {
-      "userId": "synth-0291",
-      "returning": false,
-      "sessionsPlanned": 2,
       "sessionsDone": 1,
       "personas": [
-        "stuck",
+        "manual",
         "stuck"
       ]
     },
     {
-      "userId": "synth-0292",
+      "userId": "synth-0090",
+      "returning": true,
+      "sessionsPlanned": 1,
+      "sessionsDone": 1,
+      "personas": [
+        "quick"
+      ]
+    },
+    {
+      "userId": "synth-0110",
+      "returning": true,
+      "sessionsPlanned": 1,
+      "sessionsDone": 1,
+      "personas": [
+        "quick"
+      ]
+    },
+    {
+      "userId": "synth-0020",
+      "returning": true,
+      "sessionsPlanned": 1,
+      "sessionsDone": 0,
+      "personas": [
+        "quick"
+      ]
+    },
+    {
+      "userId": "synth-0081",
+      "returning": true,
+      "sessionsPlanned": 2,
+      "sessionsDone": 2,
+      "personas": [
+        "quick",
+        "bounce"
+      ]
+    },
+    {
+      "userId": "synth-0295",
+      "returning": false,
+      "sessionsPlanned": 2,
+      "sessionsDone": 2,
+      "personas": [
+        "abandon",
+        "bounce"
+      ]
+    },
+    {
+      "userId": "synth-0296",
       "returning": false,
       "sessionsPlanned": 2,
       "sessionsDone": 1,
       "personas": [
         "quick",
-        "abandon"
+        "manual"
       ]
     },
     {
-      "userId": "synth-0293",
+      "userId": "synth-0297",
       "returning": false,
       "sessionsPlanned": 1,
       "sessionsDone": 1,
       "personas": [
-        "bounce"
+        "manual"
       ]
     },
     {
-      "userId": "synth-0294",
+      "userId": "synth-0298",
       "returning": false,
-      "sessionsPlanned": 2,
-      "sessionsDone": 2,
+      "sessionsPlanned": 1,
+      "sessionsDone": 1,
       "personas": [
-        "manual",
-        "bounce"
+        "manual"
       ]
     }
   ]
